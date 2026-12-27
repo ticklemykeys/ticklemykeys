@@ -16,4 +16,4 @@ We're developing and testing the next generation in the open. The designs are en
 
 ![Porta John engineering preview](https://dropper.waylonwalker.com/file/02b08b18-c2f4-4525-810d-1e8305b373ea.webp)
 
-Follow the [build journal](https://ticklemykeys.com/blog/) for the decisions, mistakes and improvements along the way.
+A new build journal is in the works. Until it launches, follow design progress in the [keyboard repository](https://github.com/ticklemykeys/keyboards).
