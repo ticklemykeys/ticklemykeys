@@ -1,5 +1,19 @@
-![hero image](https://ticklemykeys.com/og.webp)
+# Tickle My Keys
 
-Tickle My Keys is a custom keyboard shop that makes custom keyboards. For your needs, we spcialize in building portable ergomechanical keyboards you can toss in a backpack and plop on your laptop. They are built to last.
+**A keyboard you can make your own.**
 
-check out the website for more details https://ticklemykeys.com
+Portable ergonomic mechanical keyboards designed to go wherever you work. Built around 3D-printable, repairable parts, open designs, and the freedom to change things.
+
+[Explore Tickle My Keys](https://ticklemykeys.com/) · [Keyboard design files](https://github.com/ticklemykeys/keyboards)
+
+## In the workshop
+
+- **Porta John** — compact and full-width ergonomic keyboard prototypes, including split layouts.
+- **Macropads** — small MX-switch boards for the keys you reach for most.
+- **Making and repairing** — parametric CAD, fit coupons, documented revisions, and replaceable parts.
+
+We're developing and testing the next generation in the open. The designs are engineering prototypes; print and assembly readiness varies by part and revision.
+
+![Porta John engineering preview](https://dropper.waylonwalker.com/file/02b08b18-c2f4-4525-810d-1e8305b373ea.webp)
+
+Follow the [build journal](https://ticklemykeys.com/blog/) for the decisions, mistakes and improvements along the way.
