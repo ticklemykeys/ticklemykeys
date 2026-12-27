@@ -1,6 +1,6 @@
 # Tickle My Keys
 
-**A keyboard you can make your own.**
+**Desk feel. Backpack size.**
 
 Portable ergonomic mechanical keyboards designed to go wherever you work. Built around 3D-printable, repairable parts, open designs, and the freedom to change things.
 
